@@ -1,4 +1,4 @@
 a=5
 b=6
 
-result=a+b
+result=a-b+10
